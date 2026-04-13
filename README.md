@@ -1,4 +1,4 @@
-# CVM OS 1.0
+# CVM OS
 
 A specialized, bare-metal operating system for the **ESP32-S3-Zero** designed to host and manage the **C-Virtual Machine (cvm)**. This project focuses on resource management and running stack-based binary applications directly from the hardware.
 
